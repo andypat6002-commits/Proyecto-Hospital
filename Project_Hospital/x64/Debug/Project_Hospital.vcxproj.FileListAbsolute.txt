@@ -1,0 +1,5 @@
+C:\Users\Usuario\source\repos\Project_Hospital\Project_Hospital\x64\Debug\Project_Hospital.vcxproj.AssemblyReference.cache
+C:\Users\Usuario\source\repos\Project_Hospital\Project_Hospital\x64\Debug\ProjectHospital.loginForm.resources
+C:\Users\Usuario\source\repos\Project_Hospital\Project_Hospital\x64\Debug\ProjectHospital.menuForm.resources
+C:\Users\Usuario\source\repos\Project_Hospital\Project_Hospital\x64\Debug\Project_Hospital.vcxproj.GenerateResource.cache
+C:\Users\Usuario\source\repos\Project_Hospital\Project_Hospital\x64\Debug\ProjectHospital.adminForm.resources
